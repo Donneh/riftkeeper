@@ -18161,6 +18161,20 @@
     ],
     "printings": [
       {
+        "id": "sfd-054-221",
+        "publicCode": "SFD-054/221",
+        "set": {
+          "code": "SFD",
+          "name": "Spiritforged"
+        },
+        "collectorNumber": 54,
+        "variant": "standard",
+        "rarity": "rare",
+        "artist": "Envar Studio",
+        "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3d425589c74dbff818fa09db134fdd8bb7136420-744x1039.png",
+        "orientation": "portrait"
+      },
+      {
         "id": "sfd-054a-221",
         "publicCode": "SFD-054a/221",
         "set": {
