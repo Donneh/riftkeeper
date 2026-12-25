@@ -18223,6 +18223,20 @@
         "artist": "Envar Studio",
         "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/e63ab3370a6e4ce4baddfba12ab92468f6cc9541-744x1039.png",
         "orientation": "portrait"
+      },
+      {
+        "id": "sfd-119a-221",
+        "publicCode": "SFD-119a/221",
+        "set": {
+          "code": "SFD",
+          "name": "Spiritforged"
+        },
+        "collectorNumber": 119,
+        "variant": "alt-art",
+        "rarity": "showcase",
+        "artist": "League Splash Team",
+        "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a5796125bdb0af8ceb60cd0c5c273c6417e0f7da-744x1039.png",
+        "orientation": "portrait"
       }
     ]
   },
